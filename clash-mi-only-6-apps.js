@@ -1,3 +1,4 @@
+// Sha Niu Global Routing
 function main(config) {
   config.rules = [
     // Local / private network direct
