@@ -5,5 +5,5 @@ Clash Mi override rules for common overseas services. Selected domains use the `
 Raw override URL:
 
 ```text
-https://raw.githubusercontent.com/Makabakakakakakakakaka/clash-mi-rules/main/clash-mi-only-6-apps.js
+https://raw.githubusercontent.com/Makabakakakakakakakaka/clash-mi-rules/main/sha-niu-global-routing.js
 ```
