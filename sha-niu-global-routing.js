@@ -10,8 +10,12 @@ function main(config) {
 
     // Muse
     "DOMAIN-SUFFIX,muse.ai,性价比机场",
+    "DOMAIN-SUFFIX,metaaivm.com,性价比机场",
     "DOMAIN-SUFFIX,meta.ai,性价比机场",
     "DOMAIN-SUFFIX,meta.com,性价比机场",
+    "DOMAIN-SUFFIX,facebook.net,性价比机场",
+    "DOMAIN-SUFFIX,fbsbx.com,性价比机场",
+    "DOMAIN-SUFFIX,tfbnw.net,性价比机场",
 
     // X
     "DOMAIN-SUFFIX,x.com,性价比机场",
